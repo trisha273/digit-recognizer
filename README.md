@@ -29,7 +29,7 @@
 - 42,000 labelled training images and 28,000 unlabelled test images
 - Fairly balanced classes, from 3,795 to 4,684 images per digit
 - No missing values
-- Included in data/
+- Not included in this repository because of its size
 
 ![Sample digits](images/sample_digits.png)
 
@@ -70,7 +70,7 @@
 
 ```
 digit-recognizer/
-├── data/                        # dataset
+├── data/                        # dataset(not commited)
 ├── images/                      # charts and sample images
 ├── notebooks/
 │   └── digit_recognizer.ipynb   # exploration, training and evaluation
