@@ -70,7 +70,7 @@
 
 ```
 digit-recognizer/
-├── data/                        # dataset (not committed)
+├── data/                        # dataset
 ├── images/                      # charts and sample images
 ├── notebooks/
 │   └── digit_recognizer.ipynb   # exploration, training and evaluation
